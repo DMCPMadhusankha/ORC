@@ -299,12 +299,8 @@ if st.button("Search"):
                 with col3:
                     st.markdown('<p style="font-size:18px; font-weight: bold;">Breakdown</p>', unsafe_allow_html=True)
                     
-                    i = c.get("breakdown", {})
-                    st.markdown(
-                        f"- Skills match : {i.get('skills_match')}\n"
-                        f"- Experience Match : {i.get('experience_match')}\n"
-                        f"- Education Match : {i.get('education_match')}"
-                    )
+                    i = c.get("breakdown", [])
+                    st.markdown(f"- Skills match : {i.get("skills_match")}\n- Experience Match : {i.get("experience_match")}\n- Education Match : {i.get("education_match")}")
 
                 with col4:
                     st.markdown('<p style="font-size:18px; font-weight: bold;">Strengths</p>', unsafe_allow_html=True)
